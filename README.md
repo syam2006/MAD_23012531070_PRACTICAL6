@@ -38,4 +38,4 @@ Implement a frame-by-frame animation on the ImageView to cycle through different
 Use an <animation-list> in a drawable resource for the frame-by-frame animation.
 Screenshots
 
-![image alt]()
+![image alt](https://github.com/syam2006/MAD_23012531070_PRACTICAL6/blob/bd9ed789900a9385b76968ffc78b4f0d10108860/Screenshot%202025-11-26%20205452.png)
